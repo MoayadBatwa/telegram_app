@@ -1,0 +1,182 @@
+[
+  {
+    "id": "1",
+    "name": "Aya",
+    "lastMessage": "See you at 9:00!",
+    "time": "10:05 PM",
+    "avatarUrl": "https://i.pravatar.cc/150?u=aya",
+    "unreadCount": 2,
+    "isRead": false
+  },
+  {
+    "id": "2",
+    "name": "Flutter Dev Group",
+    "lastMessage": "Check out this new package!",
+    "time": "09:45 PM",
+    "avatarUrl": "https://i.pravatar.cc/150?u=flutter",
+    "unreadCount": 0,
+    "isRead": true
+  },
+  {
+    "id": "3",
+    "name": "Saved Messages",
+    "lastMessage": "Draft: Senior Project ideas",
+    "time": "Yesterday",
+    "avatarUrl": "https://i.pravatar.cc/150?u=saved",
+    "unreadCount": 0,
+    "isRead": true
+  },
+  {
+    "id": "4",
+    "name": "Tuwaiq Academy",
+    "lastMessage": "Don't forget to submit your Flutter assignment by midnight.",
+    "time": "08:30 PM",
+    "avatarUrl": "https://i.pravatar.cc/150?u=tuwaiq",
+    "unreadCount": 15,
+    "isRead": false
+  },
+  {
+    "id": "5",
+    "name": "Khalid",
+    "lastMessage": "Are we playing FIFA tonight? 🎮",
+    "time": "07:12 PM",
+    "avatarUrl": "https://i.pravatar.cc/150?u=khalid",
+    "unreadCount": 0,
+    "isRead": true
+  },
+  {
+    "id": "6",
+    "name": "Mom",
+    "lastMessage": "When are you coming back to Jeddah? ❤️",
+    "time": "06:45 PM",
+    "avatarUrl": "https://i.pravatar.cc/150?u=mom",
+    "unreadCount": 1,
+    "isRead": false
+  },
+  {
+    "id": "7",
+    "name": "Project Team",
+    "lastMessage": "The 3D printed parts for the robot are ready.",
+    "time": "05:20 PM",
+    "avatarUrl": "https://i.pravatar.cc/150?u=robot",
+    "unreadCount": 0,
+    "isRead": true
+  },
+  {
+    "id": "8",
+    "name": "Telegram",
+    "lastMessage": "Login code: 22375. Do not give this code to anyone.",
+    "time": "04:10 PM",
+    "avatarUrl": "https://i.pravatar.cc/150?u=telegram",
+    "unreadCount": 0,
+    "isRead": true
+  },
+  {
+    "id": "9",
+    "name": "Saudi Stock News",
+    "lastMessage": "TASI index closed up by 0.5% today.",
+    "time": "03:00 PM",
+    "avatarUrl": "https://i.pravatar.cc/150?u=tasi",
+    "unreadCount": 42,
+    "isRead": false
+  },
+  {
+    "id": "10",
+    "name": "Dr. Ahmed (KAU)",
+    "lastMessage": "Please check the updated syllabus on Blackboard.",
+    "time": "01:15 PM",
+    "avatarUrl": "https://i.pravatar.cc/150?u=kau",
+    "unreadCount": 0,
+    "isRead": true
+  },
+  {
+    "id": "11",
+    "name": "Fishing Trips Jeddah",
+    "lastMessage": "New boat available for rent this Friday! 🛥️",
+    "time": "12:00 PM",
+    "avatarUrl": "https://i.pravatar.cc/150?u=fish",
+    "unreadCount": 5,
+    "isRead": false
+  },
+  {
+    "id": "12",
+    "name": "SaaS Builders Community",
+    "lastMessage": "How to handle passive income taxes in KSA?",
+    "time": "11:30 AM",
+    "avatarUrl": "https://i.pravatar.cc/150?u=saas",
+    "unreadCount": 0,
+    "isRead": true
+  },
+  {
+    "id": "13",
+    "name": "Python Automation Bot",
+    "lastMessage": "Daily scraping task completed successfully.",
+    "time": "10:00 AM",
+    "avatarUrl": "https://i.pravatar.cc/150?u=bot",
+    "unreadCount": 0,
+    "isRead": true
+  },
+  {
+    "id": "14",
+    "name": "Fahad",
+    "lastMessage": "Check this Flutter animation I made! 🚀",
+    "time": "09:15 AM",
+    "avatarUrl": "https://i.pravatar.cc/150?u=fahad",
+    "unreadCount": 0,
+    "isRead": true
+  },
+  {
+    "id": "15",
+    "name": "Work (SEC)",
+    "lastMessage": "The IT coordination meeting is rescheduled.",
+    "time": "Yesterday",
+    "avatarUrl": "https://i.pravatar.cc/150?u=sec",
+    "unreadCount": 0,
+    "isRead": true
+  },
+  {
+    "id": "16",
+    "name": "AI News Daily",
+    "lastMessage": "Gemini 1.5 Pro updates are live.",
+    "time": "Yesterday",
+    "avatarUrl": "https://i.pravatar.cc/150?u=ai",
+    "unreadCount": 120,
+    "isRead": false
+  },
+  {
+    "id": "17",
+    "name": "Al-Wadi Gym",
+    "lastMessage": "Don't miss the crossfit session at 5 PM.",
+    "time": "Yesterday",
+    "avatarUrl": "https://i.pravatar.cc/150?u=gym",
+    "unreadCount": 0,
+    "isRead": true
+  },
+  {
+    "id": "18",
+    "name": "Sarah",
+    "lastMessage": "Did you finish the UI for the Fishing app?",
+    "time": "Monday",
+    "avatarUrl": "https://i.pravatar.cc/150?u=sarah",
+    "unreadCount": 3,
+    "isRead": false
+  },
+  {
+    "id": "19",
+    "name": "Flutter Bootcamp Support",
+    "lastMessage": "We are here to help with your project.",
+    "time": "Monday",
+    "avatarUrl": "https://i.pravatar.cc/150?u=support",
+    "unreadCount": 0,
+    "isRead": true
+  },
+  {
+    "id": "20",
+    "name": "Binance Alerts",
+    "lastMessage": "Price Alert: BTC is above $65,000.",
+    "time": "Sunday",
+    "avatarUrl": "https://i.pravatar.cc/150?u=binance",
+    "unreadCount": 0,
+    "isRead": true
+  }
+]
